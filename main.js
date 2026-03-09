@@ -11,7 +11,7 @@ const MORPH_TEXTS = ["Chúc các bạn nữ lớp 11/10", "Ngày quốc tế ph�
 
 // Thư (đúng format bạn gửi)
 const MESSAGE = [
-    "Nhân dịp ngày quốc tế phụ nữ 8/3, tập thể các bạn nam lớp 11/10 mong muốn gửi tới những nàng công chúa của lớp những lời chúc tốt đẹp nhất. Chúng mình mong các bạn sẽ luôn giữ được nụ cười trên môi, sẽ luôn xinh đẹp rạng ngời. Chúc bạn (tên riêng) 8386, vạn sự như ý, triệu sự như mơ, tỉ sự bất ngờ và hàng giờ hạnh phúc. Cảm ơn (tên riêng) vì đã đồng hành cùng với lớp nói chung và chúng tớ nói riêng trong suốt một khoảng thời gian không dài nhưng cũng đủ để có những kỉ niệm đẹp cùng nhau. Hy vọng trong thời gian tới, như gần nhất là trại, chúng ta sẽ cùng nhau có thêm thật nhiều kỉ niệm với nhau nữa nè. Một lần nữa, chúc (tên riêng) một ngày 8/3 thật vui vẻ và hạnh phúc nhé!",
+    "Nhân dịp ngày quốc tế phụ nữ 8/3, tập thể các bạn nam lớp 11/10 mong muốn gửi tới những nàng công chúa của lớp những lời chúc tốt đẹp nhất. Chúng mình mong các bạn sẽ luôn giữ được nụ cười trên môi, sẽ luôn xinh đẹp rạng ngời. Chúc bạn Tuệ Linh 8386, vạn sự như ý, triệu sự như mơ, tỉ sự bất ngờ và hàng giờ hạnh phúc. Cảm ơn Tuệ Linh vì đã đồng hành cùng với lớp nói chung và chúng tớ nói riêng trong suốt một khoảng thời gian không dài nhưng cũng đủ để có những kỉ niệm đẹp cùng nhau. Hy vọng trong thời gian tới, như gần nhất là trại, chúng ta sẽ cùng nhau có thêm thật nhiều kỉ niệm với nhau nữa nè. Một lần nữa, chúc Tuệ Linh một ngày 8/3 thật vui vẻ và hạnh phúc nhé!",
     "    Tuệ Linh",
     "    Bảy chấm ai eo chớ có đùa",
     "    Đi thi bà này bả toàn rùa", 
@@ -695,4 +695,5 @@ sealBtn.addEventListener("click", (e) => {
 /* =============================
    BOOT
 ============================= */
+
 initThree();
